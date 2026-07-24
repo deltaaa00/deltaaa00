@@ -29,9 +29,8 @@ I specialize in backend development, systems programming, and Data Science / Mac
 ---
 
 ## 🎯 What I'm Currently Working On
-- 🛠️ Developing high-performance, modular CLI utilities and asynchronous tools in Python and Rust.
+- 🛠️ Developing high-performance, modular CLI utilities in Python and Rust.
 - 📊 Analyzing data, building ML pipelines with scikit-learn, and training Computer Vision models (CNNs) in PyTorch.
 - 🌐 Writing custom scripts for packet analysis (Scapy) and managing containerized self-hosted infrastructure.
-- ⚡ Working with hardware telemetry and parsing low-level data protocols via Bluetooth (BLE).
 
 ---
