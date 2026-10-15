@@ -1,4 +1,4 @@
-# Hey there, I'm Roman! 🚀
+# Hey there, I'm deltaaa! 🚀
 
 ### 🛠️ Passionate Python Developer
 I specialize in backend development, systems programming, and Data Science / Machine Learning. I love writing efficient CLI tools, building automated pipelines, and exploring low-level software mechanics.
