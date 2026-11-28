@@ -1,36 +1,68 @@
-# Hey there, I'm deltaaa! 🚀
+<div align="center">
 
-### 🛠️ Passionate Python Developer
-I specialize in backend development, systems programming, and Data Science / Machine Learning. I love writing efficient CLI tools, building automated pipelines, and exploring low-level software mechanics.
+# Hey, I'm deltaaa 👋
 
----
+**Python developer · Backend · Automation · Machine Learning**
 
-## 🧰 Tech Stack & Tools
+I build practical tools, automate repetitive work, and explore how software works under the hood.
 
-### 🐍 Python & Data Science
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+[Explore my repositories](https://github.com/deltaaa00?tab=repositories)
 
-### 🦀 Systems & Development
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🌐 Scripting & Infrastructure
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Scapy](https://img.shields.io/badge/Scapy-%233A4D7F.svg?style=for-the-badge&logo=python&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-%23881717.svg?style=for-the-badge&logo=wireguard&logoColor=white)
-![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+</div>
 
 ---
 
-## 🎯 What I'm Currently Working On
-- 🛠️ Developing high-performance, modular CLI utilities in Python and Rust.
-- 📊 Analyzing data, building ML pipelines with scikit-learn, and training Computer Vision models (CNNs) in PyTorch.
-- 🌐 Writing custom scripts for packet analysis (Scapy) and managing containerized self-hosted infrastructure.
+## About me
+
+Python is my main language. My interests span backend development, CLI utilities, data science, and systems programming.
+
+- **Backend & automation** — web applications, scripts, and automated pipelines.
+- **Data & ML** — data analysis, scikit-learn pipelines, and computer vision with PyTorch.
+- **Systems & infrastructure** — Rust, Linux, Docker, and networking tools.
+
+## Tech stack
+
+**Backend & tooling**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Data & machine learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Infrastructure & networking**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Scapy](https://img.shields.io/badge/Scapy-3A4D7F?style=flat-square&logo=python&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
+
+## Project spotlight
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**CaptiStudio**](https://github.com/deltaaa00/CaptiStudio) | Transcribes and translates video speech, lets you edit and style subtitles, and exports SRT, VTT, or captioned MP4. | Python · Flask · Whisper · FFmpeg · Docker |
+| [**school23-notifier**](https://github.com/deltaaa00/school23-notifier) | Delivers browser push notifications with VAPID authentication and SQLite subscription storage. | Python · Flask · Web Push · SQLite |
+
+## What I enjoy building
+
+- Small, modular CLI tools in Python and Rust.
+- Data pipelines and experiments with computer vision.
+- Packet analysis scripts with Scapy.
+- Containerized applications and self-hosted services.
 
 ---
+
+<div align="center">
+
+[Browse all repositories →](https://github.com/deltaaa00?tab=repositories)
+
+</div>
