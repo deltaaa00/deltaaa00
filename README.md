@@ -50,7 +50,7 @@ Python is my main language. My interests span backend development, CLI utilities
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**CaptiStudio**](https://github.com/deltaaa00/CaptiStudio) | Transcribes and translates video speech, lets you edit and style subtitles, and exports SRT, VTT, or captioned MP4. | Python · Flask · Whisper · FFmpeg · Docker |
-| [**school23-notifier**](https://github.com/deltaaa00/school23-notifier) | Delivers browser push notifications with VAPID authentication and SQLite subscription storage. | Python · Flask · Web Push · SQLite |
+| [**QR Studio**](https://github.com/deltaaa00/qr-studio) | Generates customizable QR codes with live preview, adjustable colors, size, borders, and error correction, plus PNG download and clipboard copy. | Python · Flask · qrcode · Pillow · JavaScript |
 
 ## What I enjoy building
 
