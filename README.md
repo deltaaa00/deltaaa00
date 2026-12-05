@@ -49,6 +49,7 @@ Python is my main language. My interests span backend development, CLI utilities
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**NIT-Tools**](https://github.com/deltaaa00/NIT-Tools) | Unofficial Python client for the NIT student diary: grades, homework, class profiles, attachment downloads, and Excel reports. | Python · Playwright · Requests · XlsxWriter |
 | [**CaptiStudio**](https://github.com/deltaaa00/CaptiStudio) | Transcribes and translates video speech, lets you edit and style subtitles, and exports SRT, VTT, or captioned MP4. | Python · Flask · Whisper · FFmpeg · Docker |
 | [**QR Studio**](https://github.com/deltaaa00/qr-studio) | Generates customizable QR codes with live preview, adjustable colors, size, borders, and error correction, plus PNG download and clipboard copy. | Python · Flask · qrcode · Pillow · JavaScript |
 
